@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+   <fieldset>
+    <legend><b>Enter marks</b></legend>
+    <form oninput="x.value=(parseInt(m1.value)+parseInt(m2.value)+parseInt(m3.value))/3">
+        <label>Name</label><br>
+        <input type="text"><br><br>
+        <label>Enter marks</label><br>
+        <select name="subject" id="subject">
+            <option value="Math">Math</option>
+            <option value="Science">Science</option>
+            <option value="Drama">Drama</option>
+        </select>
+        <input type="number" name="m1"><br><br>
+        <select name="subject" id="subject">
+            <option value="Math">Math</option>
+            <option value="Science">Science</option>
+            <option value="Drama">Drama</option>
+        </select>
+        <input type="number" name="m2"><br><br>
+        <select name="subject" id="subject">
+            <option value="Math">Math</option>
+            <option value="Science">Science</option>
+            <option value="Drama">Drama</option>
+        </select>
+        <input type="number" name="m3"><br><br>
+        Average: <output name="x"></output>
+    </form>
+   </fieldset> 
+</body>
+</html>
